@@ -100,7 +100,7 @@ export const projectList = [
         name: 'niina cheng',
         desc: '座右铭：草岚这个世界',
         avatar: 'https://blog.niina.fun/avatar.png',
-        path: 'https://blog.niina.fun',
+        path: 'http://blog.niina.pro',
       },
     ],
   },
